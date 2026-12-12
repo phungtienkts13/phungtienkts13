@@ -1,4 +1,4 @@
-Hi, I'm Tien — an architect based in Vietnam.
+Hi, I'm Timmy — an architect based in Vietnam.
 
 Most of my day is spent inside SketchUp. Over the last few years, I started writing small Ruby and C++ extensions to fix the repetitive things that slowed me down — staring at a bright white screen at midnight, stretching cabinets without warping the handles, modeling curved slatted walls by hand, or tracing messy client logos.
 
